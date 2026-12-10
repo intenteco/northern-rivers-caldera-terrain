@@ -1,0 +1,13 @@
+{
+  "schema": "synth.project/v2",
+  "name": "northern-rivers-caldera-terrain",
+  "domain": "biosphere",
+  "asset_kind": "terrain",
+  "work_packet": "TW-10",
+  "biome_id": "northern-rivers-caldera",
+  "entity_iri": "https://ecopunk.org/entity/landscape/northern-rivers-caldera-terrain",
+  "entry_source": "source/northern-rivers-caldera-terrain.vibe",
+  "actuation_source": "source/actuation.vibe",
+  "manifest": "manifest.q42.yaml",
+  "license": "CC-BY-NC-ND-4.0"
+}

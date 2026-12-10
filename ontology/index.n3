@@ -1,0 +1,7 @@
+@prefix ecopunk: <https://ecopunk.org/ontology/biosphere#> .
+@prefix dct: <http://purl.org/dc/terms/> .
+
+<https://ecopunk.org/entity/landscape/northern-rivers-caldera-terrain> a ecopunk:BiomeTerrain ;
+    dct:title "Northern Rivers Volcanic Caldera Terrain" ;
+    ecopunk:biomeId "northern-rivers-caldera" ;
+    ecopunk:primaryLandform <https://ecopunk.org/entity/landscape/northern-rivers-caldera-terrain#landform> .
