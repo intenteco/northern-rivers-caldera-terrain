@@ -1,7 +1,7 @@
 {
   "schema_version": "yaml-ld-q42/v2",
   "asset_schema": "hmc-asset-schema/v2",
-  "@id": "https://ecopunk.org/entity/landscape/northern-rivers-caldera-terrain",
+  "@id": "https://ns.civics.au/ecopunk/entity/landscape/northern-rivers-caldera-terrain",
   "slug": "northern-rivers-caldera-terrain",
   "title": "Northern Rivers Volcanic Caldera Terrain",
   "source_repo": "eco-intent",
