@@ -19,7 +19,7 @@
       4.318187236785889,
       0.0
     ],
-    "colors": "canonical-SurfaceReading",
+    "colors": "absent-renderer-default",
     "field_representation": "QuantizedMesh",
     "holo_segment_count": 24,
     "lighting": {
@@ -50,8 +50,8 @@
     "screen_space_ao_samples": 12,
     "screen_space_ao_strength": 0.75,
     "shadows_available": true,
-    "tangents": "absent-renderer-derived",
-    "texture_coordinates": "absent",
+    "tangents": "authored",
+    "texture_coordinates": "authored-UV01",
     "triangle_count": 2808,
     "vertex_count": 1414,
     "vertical_tan_half_fov": 0.4142135679721832
@@ -60,16 +60,19 @@
   "schema": "synth.native-10d-preview/v1",
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
-    "bytes": 48768,
-    "path": "\\/?/<workspace>/eco-intent\\northern-rivers-caldera-terrain/dist\\northern-rivers-caldera-terrain.10d",
-    "sha256": "421517faaa038d6a8d37fc9907add20d44131495a890e37fc9ccfb63106e603e"
+    "bytes": 436352,
+    "path": "\\\\?\\C:\\synth-output\\scratch\\ecointent_stage\\northern-rivers-caldera-terrain\\subd\\export\\northern-rivers-caldera-terrain-pbr.10d",
+    "sha256": "a282ab13f88a241868e756e5343b452d432d7ab5a763138ea1d87dcf66381b36"
   },
   "textures": {
-    "status": "no HMC supplied; renderer fallback textures may be used"
+    "auto_discovered": false,
+    "requested": 0,
+    "resident": 0,
+    "status": "no external MAT4 textures referenced"
   },
   "views": [
     {
-      "bytes": 390036,
+      "bytes": 4812316,
       "camera_distance_applied": 66.41166687011719,
       "camera_distance_requested": 66.41166687011719,
       "camera_pitch": 0.2800000011920929,
@@ -81,11 +84,11 @@
       "camera_yaw": 0.7200000286102295,
       "file": "three-quarter-view-assumed.png",
       "height": 2048,
-      "sha256": "72326557696423a5e55971e5593d087f96ffb947efd536ab94cada3d2669eb2c",
+      "sha256": "bdf307b3cf2646a4e0191bb25ca049171fa3cac779620e074a0eaa003dd5f12a",
       "width": 2048
     },
     {
-      "bytes": 259727,
+      "bytes": 4760365,
       "camera_distance_applied": 66.41166687011719,
       "camera_distance_requested": 66.41166687011719,
       "camera_pitch": 0.11999999731779099,
@@ -97,11 +100,11 @@
       "camera_yaw": 1.5707963705062866,
       "file": "side-view-assumed.png",
       "height": 2048,
-      "sha256": "16fd84e7ab242f0dde2a00dd1a8765aa7f90757abc7136bf3d00b8386dfb0a47",
+      "sha256": "d0f83a058a30d6eb6287ae6fdf217b629974996a17d2c2d449421f0c9649df4c",
       "width": 2048
     },
     {
-      "bytes": 248508,
+      "bytes": 4744420,
       "camera_distance_applied": 66.41166687011719,
       "camera_distance_requested": 66.41166687011719,
       "camera_pitch": 0.11999999731779099,
@@ -113,11 +116,8 @@
       "camera_yaw": 0.0,
       "file": "front-view-assumed.png",
       "height": 2048,
-      "sha256": "7eed18fe084a68d4dd9ca349816b64fbe3a6fa7df65e946e1a77f11abf4f87f7",
+      "sha256": "8ba7baa5b627f95def8519d303fa2ea9d7f56045e253ecd89566d31f2adcc074",
       "width": 2048
     }
-  ],
-  "work_packet": "TW-10",
-  "slug": "northern-rivers-caldera-terrain",
-  "inspected_by_generator": false
+  ]
 }
