@@ -61,7 +61,7 @@
   "scope": "native readback PNG projection; not model acceptance or an adapter capability receipt",
   "source": {
     "bytes": 436352,
-    "path": "\\\\?\\C:\\github\\eco-intent\\northern-rivers-caldera-terrain\\dist\\northern-rivers-caldera-terrain-pbr.10d",
+    "path": "northern-rivers-caldera-terrain/dist/northern-rivers-caldera-terrain-pbr.10d",
     "sha256": "0d89271c3a4077423b03530e78bc599b87bfb26ed0c7edfe7eb1e51d186a6b0f"
   },
   "textures": {
